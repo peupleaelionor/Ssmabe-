@@ -3,7 +3,7 @@ export const ROUTES = [
   { path: "/", label: "Accueil", nav: false, footer: false },
   { path: "/communautes", label: "Communautés", nav: true, footer: true },
   { path: "/create", label: "Créer un cercle", nav: true, footer: true },
-  { path: "/pricing", label: "Tarifs", nav: false, footer: true },
+  { path: "/tarifs", label: "Tarifs", nav: true, footer: true },
   { path: "/voice", label: "Voice readiness", nav: false, footer: true },
   { path: "/discussions", label: "Discussions", nav: false, footer: true },
   { path: "/createurs", label: "Créateurs", nav: true, footer: true },
