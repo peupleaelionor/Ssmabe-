@@ -1,12 +1,12 @@
 /**
  * Contenu FR — source unique de la landing.
- * Tous les textes vivent ici, pas dans les composants.
+ * Vision : un seul point d’entrée mondial qui connecte tous les pays d’Afrique (en commençant par le Congo), la diaspora et le monde.
  */
 export const fr = {
   brand: {
     name: "Songi Songi Mabé",
-    tagline: "Le téléchat moderne.",
-    signature: "Simple comme un appel. Protégé comme une plateforme.",
+    tagline: "Le téléchat qui connecte l’Afrique et le monde.",
+    signature: "Un numéro. Toutes les voix. Protégé.",
   },
 
   nav: [
@@ -19,94 +19,94 @@ export const fr = {
   navCta: "Entrer",
 
   hero: {
-    badges: ["Téléchat moderne", "Appel · WhatsApp · Web"],
+    badges: ["Un point d’entrée mondial", "Congo → Afrique → Monde"],
     title1: "Entre. Écoute.",
     title2: "Parle.",
     subtitle:
-      "Ton numéro reste privé. Né à Kinshasa, ouvert au monde.",
+      "Un seul numéro, WhatsApp ou web pour te connecter à ta ville, ton pays, toute l’Afrique et la diaspora. Né à Kinshasa. Ton numéro reste privé.",
     ctaCall: "Appeler maintenant",
     ctaWhatsApp: "WhatsApp",
     ctaEnter: "Entrer",
     ctaCreate: "Créer mon cercle",
-    trust: "18+ uniquement · Numéro masqué · Contact après consentement",
-    trustChips: ["Sans app obligatoire", "Faible connexion", "Voix protégée", "Cercles ouverts au monde"],
+    trust: "18+ · Numéro masqué · Contact après consentement · Gratuit pour parler",
+    trustChips: ["Sans app obligatoire", "Faible connexion", "Voix protégée", "Tous les pays d’Afrique"],
   },
 
-  positioning: "Simple comme un appel. Puissant comme une plateforme mondiale.",
+  positioning: "Un seul point d’entrée. Toutes les voix d’Afrique et du monde.",
 
   why: {
     title: "Pourquoi Songi Songi Mabé existe",
     problem: {
       title: "Le problème",
-      text: "Les rencontres et les communautés sont dispersées entre réseaux sociaux, groupes WhatsApp et appels privés. On donne trop vite son numéro, on perd le fil, et les personnes peu connectées restent souvent dehors.",
+      text: "Les Africains et la diaspora sont dispersés. Pour se parler, on donne son numéro trop vite ou on se perd dans des apps qui ne sont pas faites pour nous. Les liens entre villes, pays et continents se brisent.",
     },
     solution: {
       title: "Notre réponse",
-      text: "Un téléchat moderne : on appelle, on écoute, on parle, puis on rejoint un cercle si on veut. Le numéro reste protégé et chaque communauté garde une porte d’entrée simple : appel, WhatsApp, SMS, web ou mode léger.",
+      text: "Un téléchat vocal unique : tu appelles ou tu entres (WhatsApp, SMS, web), tu choisis ton pays, ta ville, ta langue et ton ambiance. Le système te connecte à la bonne voix. Du Congo à toute l’Afrique, puis à l’Europe et au monde. Sans jamais exposer ton numéro.",
     },
   },
 
   features: {
-    title: "Simple devant. Futuriste derrière.",
-    subtitle: "L’utilisateur voit l’essentiel. L’architecture prépare la voix, les cercles, la confiance et les paiements futurs.",
+    title: "Simple devant. Puissant derrière.",
+    subtitle: "Un point d’entrée. Un routage intelligent. Toutes les communautés.",
     items: [
-      { icon: "📞", name: "Appel direct", text: "Entrer même sans bonne connexion.", live: true },
-      { icon: "🎙", name: "Rencontre vocale", text: "Écouter, parler, ressentir avant de partager son contact.", live: true },
-      { icon: "💬", name: "WhatsApp / SMS", text: "Rejoindre sans installer une nouvelle app.", live: true },
-      { icon: "⚡", name: "Mode léger", text: "Pensé pour vieux Android, 2G/3G et petits écrans.", live: true },
-      { icon: "🧩", name: "Cercles", text: "Famille, diaspora, rencontre, assos, créateurs, événements." },
-      { icon: "🔒", name: "Numéro protégé", text: "Contact seulement après consentement mutuel." },
-      { icon: "🌍", name: "Diaspora", text: "Kinshasa, Paris, Bruxelles, Montréal, puis le monde." },
-      { icon: "🗣", name: "Langues", text: "Français, lingala, swahili — puis traduction vocale future." },
-      { icon: "🛡", name: "Modération", text: "Blocage, signalement, anti-arnaque, espaces 18+ séparés." },
-      { icon: "💳", name: "Lignes premium", text: "Optionnelles : priorité, événements, Mobile Money." },
-      { icon: "📲", name: "PWA", text: "Web d’abord, installable plus tard, sans friction." },
-      { icon: "🧠", name: "IA discrète", text: "Matching, sécurité, traduction et aide invisible." },
+      { icon: "📞", name: "Un seul numéro", text: "Appelle, écris sur WhatsApp ou entre sur le web. On route vers le bon pays et la bonne ville.", live: true },
+      { icon: "🎙", name: "Voix d’abord", text: "Tu parles avant de montrer ton visage ou ton numéro.", live: true },
+      { icon: "📍", name: "Par ville & pays", text: "Kinshasa, Goma, Brazzaville, Abidjan, Dakar, Paris, Montréal… et tous les autres.", live: true },
+      { icon: "⚡", name: "Mode léger", text: "Pensé pour 2G/3G, vieux Android et faible connexion.", live: true },
+      { icon: "🧩", name: "Cercles & événements", text: "Débats, soirées vocales, business, créateurs, associations." },
+      { icon: "🔒", name: "Numéro protégé", text: "Jamais affiché. Contact uniquement après double consentement." },
+      { icon: "🌍", name: "Afrique + diaspora + monde", text: "Commence au Congo. Relie tous les pays africains, puis l’Europe et le reste du monde." },
+      { icon: "🗣", name: "Langues locales", text: "Français, Lingala, Swahili, Kikongo, Tshiluba… puis d’autres." },
+      { icon: "🛡", name: "Modération", text: "Signalement, anti-arnaque, espaces 18+." },
+      { icon: "💳", name: "Premium optionnel", text: "Lignes prioritaires et événements — tu paies seulement si tu veux plus." },
+      { icon: "📲", name: "Sans app obligatoire", text: "Web, appel, WhatsApp, SMS, mode léger." },
+      { icon: "🧠", name: "Routage intelligent", text: "Le système choisit le bon pool selon pays, ville, langue et ambiance." },
     ],
   },
 
   how: {
     title: "Comment ça marche",
     intro:
-      "Le cœur reste populaire : tu appelles ou tu entres, tu choisis une ambiance, tu écoutes ou tu parles, puis tu rejoins un cercle seulement si tu veux aller plus loin.",
+      "Un seul point d’entrée pour tout le monde. Tu choisis où et avec qui tu veux parler. Le reste se fait tout seul.",
     steps: [
-      { num: "01", title: "Tu appelles ou tu entres", text: "Appel, WhatsApp, SMS, web ou mode léger : aucune app obligatoire." },
-      { num: "02", title: "Tu choisis ton ambiance", text: "Rencontre, amitié, diaspora, ville, business, famille, événement." },
-      { num: "03", title: "Tu écoutes ou tu parles", text: "La voix passe avant la photo. Tu avances sans pression." },
-      { num: "04", title: "Tu rejoins un cercle", text: "Le contact et les numéros restent protégés jusqu’au consentement." },
+      { num: "01", title: "Tu entres", text: "Un numéro, WhatsApp, SMS, web ou mode léger. Aucune app obligatoire." },
+      { num: "02", title: "Tu choisis", text: "Pays, ville, langue et ambiance (Rencontre, Diaspora, Débat, Business…)." },
+      { num: "03", title: "Tu parles", text: "Matching intelligent. Voix anonyme. Numéro protégé." },
+      { num: "04", title: "Tu continues si tu veux", text: "Cercle, événement ou contact uniquement après consentement mutuel." },
     ],
   },
 
   vibes: {
     title: "Choisis ton ambiance",
-    text: "Pas besoin de comprendre une plateforme compliquée. Tu choisis seulement l’énergie que tu veux rejoindre.",
+    text: "Du quartier à l’autre bout du monde. Une seule plateforme.",
     items: [
-      { emoji: "💛", name: "Rencontre", text: "Parler à de vraies personnes — ex. un café vocal du soir — sans jamais exposer ton numéro." },
-      { emoji: "🤝", name: "Amitié", text: "Recréer du lien : retrouver une présence, papoter après le travail, briser la solitude." },
-      { emoji: "🌍", name: "Diaspora", text: "Garder le pont vivant : ex. un cercle « Kin-Paris » pour les nouvelles du pays." },
-      { emoji: "📍", name: "Villes", text: "Ta ville en direct : Kinshasa, Goma, Lubumbashi, Paris, Bruxelles, Montréal." },
-      { emoji: "💼", name: "Business", text: "Réseau local concret : commerces du quartier, petites annonces, services et opportunités." },
-      { emoji: "🎤", name: "Créateurs", text: "Faire vivre ta voix : ex. un salon d'écoute pour artistes, podcasteurs et médias." },
-      { emoji: "🏛", name: "Associations", text: "Organiser sans usine à gaz : familles, groupes étudiants, événements et entraide." },
-      { emoji: "🕊", name: "Spiritualité", text: "Échanges respectueux et partage de valeurs : parole, guidance et transmission." },
+      { emoji: "💛", name: "Rencontre", text: "Parler à de vraies personnes de ta ville ou d’ailleurs — sans exposer ton numéro." },
+      { emoji: "🤝", name: "Amitié", text: "Retrouver du lien, briser la solitude, papoter après le travail." },
+      { emoji: "🌍", name: "Diaspora", text: "Le pont vivant entre le pays et Paris, Bruxelles, Montréal, Londres…" },
+      { emoji: "📍", name: "Villes & pays", text: "Kinshasa, Goma, Brazzaville, Abidjan, Dakar, Douala, et toutes les autres." },
+      { emoji: "💼", name: "Business", text: "Opportunités locales, réseau, petites annonces et services." },
+      { emoji: "🎤", name: "Créateurs", text: "Salons d’écoute, artistes, podcasteurs, médias." },
+      { emoji: "🏛", name: "Associations & événements", text: "Débats, soirées, entraide, groupes étudiants, familles." },
+      { emoji: "🕊", name: "Spiritualité", text: "Échanges respectueux et partage de valeurs." },
     ],
   },
 
   rdc: {
-    title: "Né à Kinshasa. Ouvert au monde.",
-    text: "Le cœur bat au Congo, mais le produit n’enferme personne. Toute communauté peut créer sa porte d’entrée.",
+    title: "Né à Kinshasa. Conçu pour connecter toute l’Afrique et le monde.",
+    text: "On commence au Congo. On relie ensuite chaque pays africain à ses habitants, à sa diaspora et aux autres continents. Un seul point d’entrée pour tous.",
     cities: ["Kinshasa", "Goma", "Lubumbashi", "Mbandaka", "Brazzaville"],
     diasporaLabel: "Diaspora",
     diaspora: ["France", "Belgique", "Canada"],
-    next: "Ensuite : Abidjan, Dakar, Douala, puis toutes les communautés du monde.",
+    next: "Puis Abidjan, Dakar, Douala, Lagos, Nairobi… et le reste du monde.",
   },
 
   forWho: {
     title: "Pour qui ?",
-    text: "Pour celles et ceux qui veulent parler, rencontrer, appartenir ou organiser sans complexité.",
+    text: "Pour toutes celles et ceux qui veulent se parler, se rencontrer ou se reconnecter — du Congo à l’Afrique entière, jusqu’en Europe et au-delà.",
     audiences: [
       "Rencontres", "Amitiés", "Diaspora", "Familles", "Créateurs",
-      "Entrepreneurs", "Commerçants", "Associations", "Événements",
+      "Entrepreneurs", "Commerçants", "Associations", "Événements & débats",
     ],
   },
 
@@ -115,38 +115,38 @@ export const fr = {
     text: "Un téléchat moderne doit être plus sûr qu’une ligne ouverte et plus humain qu’un réseau social bruyant.",
     points: [
       { icon: "🔒", title: "Numéro jamais affiché", text: "Ton contact reste masqué jusqu’à accord mutuel." },
-      { icon: "✅", title: "Consentement clair", text: "On ne force pas le contact. Les deux personnes choisissent." },
-      { icon: "⚖️", title: "Modération responsable", text: "Signalement rapide, anti-arnaque actif, 18+." },
+      { icon: "✅", title: "Consentement clair", text: "Les deux personnes choisissent. Rien n’est forcé." },
+      { icon: "⚖️", title: "Modération responsable", text: "Signalement rapide, anti-arnaque, 18+." },
       { icon: "📶", title: "Faible connexion", text: "Mode lite, WhatsApp, SMS et appel pour ne laisser personne dehors." },
-      { icon: "🗣", title: "Langues locales", text: "Lingala, swahili, kikongo, tshiluba — puis traduction future." },
-      { icon: "🧭", title: "Architecture durable", text: "Simple en façade, extensible pour 2030, 2040 et 2050." },
+      { icon: "🗣", title: "Langues africaines", text: "Lingala, Swahili, Kikongo, Tshiluba en priorité." },
+      { icon: "🧭", title: "Architecture durable", text: "Un point d’entrée aujourd’hui. Tous les continents demain." },
     ],
   },
 
   difference: {
     title: "Pourquoi c’est différent",
     points: [
-      { title: "La voix avant la photo", text: "Ici on s’écoute d’abord. Pas de swipe vide, pas de vitrine agressive." },
-      { title: "Plus simple qu’une app", text: "Tu peux entrer par appel, WhatsApp, SMS, web ou mode léger." },
-      { title: "Rencontre + cercles", text: "Le cœur reste téléchat, mais chaque groupe peut devenir un cercle organisé." },
-      { title: "Fait pour durer", text: "Les modes changent. Parler, rencontrer, appartenir et être protégé restent." },
+      { title: "Un seul point d’entrée", text: "Un numéro, un WhatsApp ou le web pour te connecter à n’importe quel pays d’Afrique ou à la diaspora." },
+      { title: "La voix avant tout", text: "Pas de swipe, pas de photos obligatoires. Tu parles, tu ressens, tu choisis." },
+      { title: "Afrique d’abord, monde ensuite", text: "Né au Congo. Conçu pour relier tous les pays africains, puis l’Europe et le reste du monde." },
+      { title: "Événements & débats", text: "Au-delà des rencontres : salons, sujets de conversation, business et communautés." },
     ],
   },
 
   roadmap: {
     title: "La route",
     phases: [
-      { tag: "Maintenant", title: "Téléchat web + bêta", text: "Landing simple, appels/WhatsApp prêts par variables, mode léger.", active: true },
-      { tag: "Ensuite", title: "Créer mon cercle", text: "Lien public, QR code, WhatsApp, SMS, règles, page lite." },
-      { tag: "Puis", title: "Voix réelle", text: "Appels, salons vocaux, profils vocaux et consentement mutuel." },
-      { tag: "Après", title: "Événements & lignes premium", text: "Salons, débats, priorité, Mobile Money et numéros premium." },
-      { tag: "Enfin", title: "Traduction & expansion", text: "Langues africaines, diaspora mondiale, IA discrète, app mobile." },
+      { tag: "Maintenant", title: "Congo + diaspora", text: "Point d’entrée unique, bêta, mode léger, WhatsApp et web.", active: true },
+      { tag: "Ensuite", title: "Toute l’Afrique centrale & de l’Ouest", text: "Plus de villes et de pays. Cercles et événements." },
+      { tag: "Puis", title: "Voix réelle + routage avancé", text: "Matching intelligent par pays, ville, langue et ambiance." },
+      { tag: "Après", title: "Lignes premium & événements", text: "Priorité, débats, salons. Mobile Money et numéros premium là où il y a du volume." },
+      { tag: "Enfin", title: "Monde entier", text: "Tous les continents. Traduction. App mobile." },
     ],
   },
 
   beta: {
     title: "Entre dans la première vague.",
-    text: "On ouvre d’abord à une communauté limitée. Les premiers testeurs façonnent le téléchat moderne avec nous.",
+    text: "On ouvre d’abord au Congo et à sa diaspora. Les premiers testeurs façonnent le téléchat qui connectera toute l’Afrique et le monde.",
     fields: { pseudo: "Prénom", country: "Pays", language: "Langue principale" },
     submit: "Rejoindre la bêta",
     submitting: "Envoi…",
@@ -154,7 +154,7 @@ export const fr = {
     successSub: "Mabé te préviendra quand la bêta ouvre.",
     note: "Numéro optionnel · Jamais affiché publiquement · Contact après consentement.",
     successByProfile: {
-      createur: "Bienvenue dans la première vague. Ton espace créateur est bien préparé.",
+      createur: "Bienvenue. Ton espace créateur est bien préparé.",
       diaspora: "Bienvenue. Ta communauté diaspora est bien prise en compte.",
       local: "Bienvenue. Ta communauté locale est bien enregistrée pour la bêta.",
     },
@@ -168,28 +168,28 @@ export const fr = {
 
   communitiesSection: {
     title: "Cercles en préparation",
-    text: "Des espaces simples par ville, ambiance et communauté. De Kinshasa à Montréal.",
+    text: "Des espaces par ville, par pays et par diaspora. De Kinshasa à Montréal, et bientôt partout en Afrique.",
     cta: "Voir les cercles",
   },
 
   contactSection: {
     title: "Parler à l’équipe",
-    text: "Une question, un partenariat, une communauté à lancer ? On répond.",
+    text: "Une question, un partenariat, une communauté ou un pays à lancer ? On répond.",
   },
 
   faq: [
-    { q: "C’est quoi Songi Songi Mabé ?", a: "Un téléchat moderne : appel, voix, WhatsApp, SMS, web, cercles et communautés — avec le numéro toujours protégé." },
-    { q: "Est-ce limité à la RDC ?", a: "Non. Le cœur bat à Kinshasa, mais la plateforme est pensée pour toutes les communautés : Afrique, diaspora et monde." },
-    { q: "Mon numéro est-il visible ?", a: "Jamais. Le numéro n’est jamais affiché publiquement et le contact ne s’échange qu’après consentement mutuel." },
-    { q: "Faut-il installer une application ?", a: "Non. Le web, WhatsApp, SMS, l’appel et le mode léger passent avant l’app. L’app viendra plus tard." },
-    { q: "Est-ce gratuit ?", a: "Oui pour entrer et parler (matching local, cercles publics, Mboka, Lingala). Les lignes premium, priorité et événements sont optionnels." },
-    { q: "Comment créer un cercle ?", a: "La page Créer un cercle prépare le flow : lien, QR code, WhatsApp, SMS, appel, règles et page lite." },
-    { q: "Comment rejoindre la bêta ?", a: "Le formulaire prend une minute. Prénom, pays, langue — email ou téléphone selon le canal choisi." },
+    { q: "C’est quoi Songi Songi Mabé ?", a: "Un téléchat vocal avec un seul point d’entrée (numéro, WhatsApp ou web) qui te connecte à ta ville, ton pays, toute l’Afrique et la diaspora. Numéro toujours protégé." },
+    { q: "Est-ce seulement pour le Congo ?", a: "Non. On commence au Congo. L’objectif est de connecter tous les pays d’Afrique entre eux et avec leur diaspora, puis le monde entier." },
+    { q: "Il y a un seul numéro pour tout le monde ?", a: "Oui. Un point d’entrée unique (numéro + WhatsApp + web). Le système route ensuite selon ton pays, ta ville, ta langue et ton ambiance." },
+    { q: "Mon numéro est-il visible ?", a: "Jamais. Le contact ne s’échange qu’après consentement mutuel." },
+    { q: "Faut-il installer une application ?", a: "Non. Appel, WhatsApp, SMS, web et mode léger suffisent." },
+    { q: "Est-ce gratuit ?", a: "Oui pour entrer et parler. Les lignes premium, priorité et événements sont optionnels." },
+    { q: "Comment ça marche pour plusieurs pays ?", a: "Tu choisis ton pays et ta ville à l’entrée. On te connecte au bon pool de personnes." },
   ],
 
   footer: {
-    signature: "Songi Songi Mabé — Le téléchat moderne. Simple comme un appel.",
-    status: "Bêta privée en préparation · Web + appel + WhatsApp + SMS + lite ready",
+    signature: "Songi Songi Mabé — Un point d’entrée. Toutes les voix d’Afrique et du monde.",
+    status: "Bêta privée en préparation · Congo → Afrique → Monde",
     contact: "hello@songisongi.app",
     countries: "🇨🇩 🇨🇬 🇨🇮 🇸🇳 🇨🇲 🇫🇷 🇧🇪 🇨🇦 🌍",
     links: [
